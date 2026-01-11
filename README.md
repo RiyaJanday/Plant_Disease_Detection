@@ -1,6 +1,4 @@
-Project 8: Plant Disease Detection using CNN
-
-Internship: AI/ML Internship – Tamizhan Skills RISE
+Plant Disease Detection using CNN
 
 Objective:
 The objective of this project is to develop a Convolutional Neural Network (CNN) model to detect plant diseases from leaf images. The project provides a user-friendly Streamlit interface that allows users to upload a plant leaf image and get an accurate disease prediction. It helps in early identification of plant diseases, potentially improving agricultural yield and crop health.
@@ -76,11 +74,3 @@ Output Samples:
 
  test_accuracy.png: Screenshot of terminal output showing test accuracy.
  prediction_interface.png: Streamlit app screenshot with uploaded leaf and predicted disease label.
-
-Submitted By:
-
-Name: Riya Janday
-College: Parul University
-Course: B.Tech CSE with specialization in AI
-Project Number: 8
-Project Title: Plant Disease Detection using CNN
